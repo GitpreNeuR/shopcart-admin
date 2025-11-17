@@ -1,0 +1,21 @@
+import React from 'react';
+import logo from '../assets/logo.png';
+import { Image, Progress, VStack } from '@chakra-ui/react';
+
+function PreLoader() {
+  return (
+    <VStack
+      w='100%'
+      h='100vh'
+      spacing='4'
+      justifyContent='center'
+      alignItems='center'
+    >
+      <Image src={logo} width='150px' />
+      <Progress size='xs' w='40%' colorScheme='violet' isIndeterminate />
+      
+    </VStack>
+  );
+}
+
+export default PreLoader;
