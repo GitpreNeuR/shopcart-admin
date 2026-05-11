@@ -1,4 +1,3 @@
-import React from 'react';
 import {
   FaHome,
   FaProductHunt,
@@ -6,14 +5,13 @@ import {
   FaUserTie,
 } from 'react-icons/fa';
 
-import {BiCategory} from 'react-icons/bi'
 
 export const LinkItems = [
   { name: 'Home', url: '/', icon: <FaHome /> },
   { name: 'Products', url: '/products', icon: <FaProductHunt /> },
   { name: 'Orders', url: '/orders', icon: <FaShoppingCart /> },
   { name: 'Admins', url: '/admins', icon: <FaUserTie /> },
-  {name:'Categories',url:'/categories',icon:<BiCategory/>}
+  // {name:'Categories',url:'/categories',icon:<BiCategory/>}
 ];
 
 export const orderStatusList = [

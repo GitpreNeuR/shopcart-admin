@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { VStack, Image, HStack, Box } from '@chakra-ui/react';
+import { VStack, Image, HStack } from '@chakra-ui/react';
 
 function ImagesList({ images = [{ url: '' }] }) {
   const [mainImage, setMainImage] = useState(images[0]);

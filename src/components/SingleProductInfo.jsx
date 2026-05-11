@@ -9,7 +9,7 @@ import {
   Tr,
   Td,
   Box,
-  Tag,
+  
 } from '@chakra-ui/react';
 import { formatPrice } from '../utils/helpers';
 import { useAdminContext } from '../context/admin_context';

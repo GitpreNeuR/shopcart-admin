@@ -1,5 +1,4 @@
-import { HStack, VStack, Text, Image, Box, Tag } from '@chakra-ui/react';
-import React from 'react';
+import { HStack, VStack, Text, Image, Box } from '@chakra-ui/react';
 import { formatPrice } from '../utils/helpers';
 
 function OrderItemsList({ orderItems }) {

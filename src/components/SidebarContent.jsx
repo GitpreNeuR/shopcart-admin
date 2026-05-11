@@ -15,7 +15,7 @@ export default function SidebarContent({ onClose, ...rest }) {
   const {
     currentUser: { privilege },
   } = useUserContext();
-  const [Links, setLinks] = useState([]);
+  const [links, setLinks] = useState([]);
 
   useEffect(() => {
     if (privilege === 'super') {
@@ -46,7 +46,7 @@ export default function SidebarContent({ onClose, ...rest }) {
         <Image src={logo} />
         <CloseButton display={{ base: 'flex', md: 'none' }} onClick={onClose} />
       </Flex>
-      {Links.map((link) => (
+      {links.map((link) => (
         <NavItem key={link.name} icon={link.icon} url={link.url}>
           {link.name}
         </NavItem>

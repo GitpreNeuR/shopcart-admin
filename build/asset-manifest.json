@@ -1,0 +1,11 @@
+{
+  "files": {
+    "main.js": "/static/js/main.47026d32.js",
+    "static/media/logo.png": "/static/media/logo.44fdfd4a4146d2c7ce4d.png",
+    "index.html": "/index.html",
+    "main.47026d32.js.map": "/static/js/main.47026d32.js.map"
+  },
+  "entrypoints": [
+    "static/js/main.47026d32.js"
+  ]
+}
